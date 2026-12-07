@@ -14,7 +14,7 @@
 
             while (!int.TryParse(Console.ReadLine(), out keuze))
             {
-                Console.WriteLine("ongeldig invoer, voer een getal in van 1 tot 3");
+                Console.WriteLine("ongeldig invoer, voer een getal in van 1 tot 3 ");
 
 
             }
